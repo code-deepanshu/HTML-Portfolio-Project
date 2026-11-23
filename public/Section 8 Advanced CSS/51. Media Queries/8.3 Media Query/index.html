@@ -15,9 +15,36 @@ TODO: Change the background color for each device
   <title>Media Query</title>
   <style>
     body {
-      background-color: aquamarine;
+      background-color: green;
     }
-  </style>
+
+    /*for mobile phones*/
+    @media (max-width: 480px) and (min-width: 319px) { 
+      body {
+      background-color: purple;
+      }
+      }
+
+      /*for iPads and Tablets*/
+      @media (max-width: 1200px) and (min-width: 481px) { 
+      body {
+      background-color: blue;
+      }
+      }
+      
+      /*for laptops*/
+      @media (max-width: 1600px) and (min-width: 1201px) { 
+      body {
+        background-color: yellow;
+          }
+      }
+      /*for desktops*/
+      @media (min-width: 1601px) { 
+      body {
+      background-color: brown;
+      }
+      }
+        </style>
 </head>
 
 <body>
