@@ -9,44 +9,47 @@
    <style>
       body {
          font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-         background-color: aliceblue;
-         border: 5px solid rgb(4, 175, 46);
+         background-color:  rgba(221, 215, 152, 0.836);
+         border: 0px solid palegoldenrod;
          border-radius: 10px;
       }
 
       .project-list{
          display: flex;
-         flex-flow: column wrap;
+         flex-flow: row wrap;
          
-         justify-content: space-around;
+         justify-content: space;
          align-items: flex-start;
          align-content: flex-start;
          gap: 10px;
 
-         padding-left: 12px;
-         padding-right: 12px;
+         padding-left: 0px;
+         padding-right: 0px;
          }
 
 
-      h1 {
+      .title {
          text-align: center;
          font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
-         color: saddlebrown;
-      }
+         background-color: #e2b714;
+         border-radius: 10px;
+         color: #323437;
+            }
 
       .project{
-         color: rgb(0, 128, 0);
-         background-color: rgb(126, 226, 95);
-         border-radius: 3px;
+
+         text-align: center;
+         color: rgb(0, 0, 0);
+         background-color: rgb(207, 203, 150);
+         border-radius: 10px;
          height: auto;
          font-weight: 800;
-         width: 300px; 
-         border: solid green 0px;
          padding: 10px;
          }
 
       a{
          text-decoration: none;
+         color: saddlebrown;
       }
 
    
@@ -55,17 +58,16 @@
 
 <body>
    <div class="page-body">
-      <h1>Deepanshu's Portfolio</h1>
+      <div class="title"><h1>Deepanshu's Portfolio</h1></div>
       
        <div class="project-list">
-         <hr />
          <div class="project"><a href="./public/Resume/Resume.html">Resume</a></div>
          <div class="project"><a href="./public/Section 8 Advanced CSS/52. [Project] Web Design Agency Website/8.4 Web Design Agency Project/index.html">Creative Design Agency Website</a></div>
-         <div class="project"><a href="./public/2.4 Movie Ranking Project/index.html">16. [Project] Movie Ranking</a></div>
+         <div class="project"><a href="./public/2.4 Movie Ranking Project/index.html">Movie Ranking</a></div>
          <div class="project"><a href="./public/3.4 Birthday Invite Project/index.html">Birthday Invitation Project</a></div>
          <div class="project"><a href="./public/Colour Vocab Website/color_vocab.html">Color Vocab Website</a></div>
-         <div class="project"><a href="./public/6.0 CSS Colors/index.html">6.0 CSS Colors</a></div>
-         <div class="project"><a href="./public/Section 6 CSS Properties/42. [Project] Motivational Poster Website/6.4 Motivation Meme Project/index.html">42.[Project] Motivational Poster Website</a></div>
+         <div class="project"><a href="./public/6.0 CSS Colors/index.html">CSS Colors</a></div>
+         <div class="project"><a href="./public/Section 6 CSS Properties/42. [Project] Motivational Poster Website/6.4 Motivation Meme Project/index.html">Motivational Poster Website</a></div>
          <div class="project"><a href="./public/Section 9 Flexbox/58. [Project] Pricing Table/index.html">Flex Table</a></div>
          <div class="project"><a href="./public/Contact_me.html">Contact Me</a></div>
          <div class="project"><a href="./public/About_me .html">About Me</a></div>
